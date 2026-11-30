@@ -6,6 +6,14 @@ version numbers follow [SemVer](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+
+- The skill's description is 981 characters, within the Agent Skills limit of
+  1,024. At 1,111, pi warned on load, and stricter installers can skip it.
+  Every trigger phrase is kept.
+
+### Planned
+
 - TypeScript / Node reference implementation (`examples/typescript/`).
 - `adapters/continue.md` + `adapters/windsurf.md` field-testing.
 - `ci/` workflow templates for GitHub Actions, GitLab CI, pre-commit.
